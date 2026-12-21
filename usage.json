@@ -1,0 +1,33 @@
+{
+  "workspace": "/home/hatch/workspace/contests/dark-factory/band-work/result",
+  "sessions": 2,
+  "models": {
+    "omniai/gpt-6.1-sol": {
+      "input": 7068596,
+      "cache_write": 0,
+      "cache_read": 29188949,
+      "output": 139206,
+      "first": "2026-12-18T10:06:07.923Z",
+      "last": "2026-12-18T15:00:32.047Z",
+      "sessions": 1
+    },
+    "raccoon/sn-kimi-k3-1-pro": {
+      "input": 3845892,
+      "cache_write": 2589534,
+      "cache_read": 77330591,
+      "output": 190746,
+      "first": "2026-12-19T06:44:31.125Z",
+      "last": "2026-12-21T00:23:17.674Z",
+      "sessions": 1
+    },
+    "codearts/kimi-k3.1-pro": {
+      "input": 8991221,
+      "cache_write": 0,
+      "cache_read": 109913509,
+      "output": 280429,
+      "first": "2026-12-18T10:03:59.851Z",
+      "last": "2026-12-21T11:48:51.729Z",
+      "sessions": 2
+    }
+  }
+}
